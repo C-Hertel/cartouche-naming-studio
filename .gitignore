@@ -1,0 +1,10 @@
+node_modules/
+dist/
+private/
+__pycache__/
+.DS_Store
+.idea/
+.vscode/
+*.log
+# Internal working notes
+HANDOFF.md
