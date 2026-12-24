@@ -1,0 +1,382 @@
+{
+  "id": "slug-of-the-project",
+  "title": "Project name, two to four words",
+  "brief": {
+    "lang": "en | de, the language of the room",
+    "kind": "company | merger | product | family | feature",
+    "subject": "",
+    "audience": "",
+    "pressure": "",
+    "objective": "",
+    "quotes": [
+      {
+        "text": "word for word",
+        "who": ""
+      }
+    ],
+    "facts": [
+      "what only insiders know, one short sentence each"
+    ],
+    "products": [
+      {
+        "name": "real name or code",
+        "does": "",
+        "line": ""
+      }
+    ],
+    "words": [
+      "words the client uses about itself"
+    ],
+    "competitors": [
+      {
+        "name": "",
+        "why": "their claim, word for word"
+      }
+    ],
+    "future": [
+      "lines and markets that may come"
+    ],
+    "strengthA": "",
+    "strengthB": "",
+    "story": "",
+    "claim": "",
+    "stem": "",
+    "win": "",
+    "have": "",
+    "need": "",
+    "say": "",
+    "forms": [
+      "company | device | software | service | method | material"
+    ],
+    "thing": "one or two words: it is a ...",
+    "uses": [
+      "a sentence a customer will really say, with ___ for the name"
+    ],
+    "markets": [
+      "en",
+      "de"
+    ],
+    "where": "",
+    "maxSyllables": 4,
+    "maxLetters": 12,
+    "tone": {
+      "hard": 60,
+      "large": 40
+    },
+    "types": [
+      "real",
+      "compound",
+      "pair",
+      "coined",
+      "clipped",
+      "respelled",
+      "empty"
+    ],
+    "admired": [
+      {
+        "name": "",
+        "why": ""
+      }
+    ],
+    "rejected": [
+      {
+        "name": "",
+        "why": ""
+      }
+    ],
+    "notBe": [],
+    "avoid": [],
+    "old": [],
+    "carries": [],
+    "focus": [
+      "match",
+      "familiar"
+    ],
+    "signed": 0
+  },
+  "reason": {
+    "about": "one word",
+    "drive": [
+      "",
+      "",
+      ""
+    ],
+    "promiseA": "",
+    "riskA": "",
+    "promiseB": "",
+    "riskB": "",
+    "overlap": "",
+    "client": "",
+    "units": [
+      {
+        "word": "",
+        "kind": "thing | verb | tool | word part | moment",
+        "why": "",
+        "refs": [
+          "P1"
+        ]
+      }
+    ],
+    "refs": {
+      "about": [
+        "Q1"
+      ],
+      "a": [
+        "Q1"
+      ],
+      "b": [
+        "P2"
+      ]
+    }
+  },
+  "obvious": [
+    "the forty names everybody would offer"
+  ],
+  "sieve": {
+    "written": 0,
+    "nolink": 0,
+    "generic": 0,
+    "obvious": 0
+  },
+  "routes": [
+    {
+      "id": "r1",
+      "way": "unit | activity | quality | moment | people | place | object | nature | tale | founder",
+      "title": "",
+      "ending": "",
+      "argument": "",
+      "refs": [
+        "P1"
+      ],
+      "anchor": "what everybody already knows about the word",
+      "against": "the sentence somebody will say to kill it",
+      "at": 50,
+      "lead": "",
+      "alternates": [],
+      "claim": "",
+      "state": "open | kept | dropped"
+    }
+  ],
+  "names": [
+    {
+      "id": "n1",
+      "name": "",
+      "type": "coined",
+      "team": "catalogue | activity | role | known | roots | odd | own",
+      "routeId": "r1",
+      "routed": true,
+      "refs": [
+        "P1"
+      ],
+      "origin": "how it comes out of that evidence",
+      "anchor": "what people already know about it",
+      "scored": false,
+      "scores": {
+        "match": 0,
+        "fit": 0,
+        "familiar": 0,
+        "memory": 0,
+        "distinct": 0,
+        "say": 0,
+        "scale": 0,
+        "mark": 0,
+        "look": 0,
+        "bridge": 0
+      },
+      "flag": "ok | risk | bold | out",
+      "note": "",
+      "state": "pool | short | final | out",
+      "votes": {
+        "up": 0,
+        "safe": 0,
+        "no": 0
+      },
+      "card": {
+        "why": "",
+        "sound": "",
+        "apart": "",
+        "grow": "",
+        "concern": "",
+        "split": "",
+        "claim": "",
+        "line": "",
+        "system": [
+          {
+            "line": "",
+            "name": ""
+          }
+        ]
+      },
+      "proof": {
+        "meanings": [
+          {
+            "as": "origin | noun | verb | unit | in the products | everyday",
+            "text": ""
+          }
+        ],
+        "already": "",
+        "contains": "",
+        "ads": [
+          {
+            "head": "a line only this name can carry",
+            "body": "a fact from the evidence"
+          }
+        ],
+        "lines": [
+          "sentences from the customer's own day"
+        ],
+        "marks": {
+          "one key per sentence": "holds | breaks"
+        },
+        "doubts": [
+          {
+            "says": "",
+            "answer": ""
+          }
+        ]
+      },
+      "usage": {
+        "cause": "why it breaks",
+        "rule": "how to use it",
+        "form": "the name with its second word",
+        "verdict": "use | drop",
+        "lines": [
+          "repaired sentences"
+        ],
+        "instead": [
+          {
+            "name": "",
+            "why": ""
+          }
+        ]
+      },
+      "tension": null,
+      "clearance": {
+        "passes": [
+          {
+            "found": [
+              {
+                "name": "",
+                "what": "",
+                "url": "https://",
+                "near": false
+              }
+            ],
+            "language": "",
+            "domain": "",
+            "advice": "",
+            "verdict": "yellow | red"
+          }
+        ],
+        "registers": [
+          "tmview",
+          "dpma",
+          "uspto",
+          "wipo"
+        ],
+        "verdict": "green | red or empty",
+        "note": ""
+      },
+      "sent": "",
+      "quick": null
+    }
+  ],
+  "caseFor": [
+    {
+      "title": "",
+      "text": ""
+    }
+  ],
+  "bench": {
+    "written": 0,
+    "list": [
+      {
+        "text": "a claim",
+        "why": "the fact that makes it true only here"
+      }
+    ]
+  },
+  "chief": null,
+  "decision": {
+    "nameId": "",
+    "why": "",
+    "by": ""
+  },
+  "launch": null,
+  "asks": [
+    {
+      "id": "a1",
+      "q": "",
+      "fact": "",
+      "from": "brief"
+    }
+  ],
+  "wall": {
+    "round": 0,
+    "size": 0,
+    "cards": [
+      {
+        "name": "",
+        "say": "",
+        "kill": ""
+      }
+    ],
+    "lost": "",
+    "next": [
+      {
+        "where": "",
+        "near": []
+      }
+    ],
+    "passed": [
+      {
+        "name": "",
+        "why": ""
+      }
+    ]
+  },
+  "plain": [
+    ""
+  ],
+  "cold": {
+    "names": [
+      ""
+    ],
+    "bench": [
+      ""
+    ],
+    "votes": [
+      {
+        "who": "customer",
+        "ranking": [
+          ""
+        ],
+        "hears": [
+          {
+            "name": "",
+            "as": ""
+          }
+        ],
+        "shame": [
+          ""
+        ],
+        "trade": [
+          ""
+        ],
+        "best": "",
+        "worst": ""
+      }
+    ],
+    "sore": [
+      {
+        "who": "insider-1",
+        "name": "",
+        "why": "",
+        "dread": "yes"
+      }
+    ]
+  },
+  "door": [
+    ""
+  ]
+}
