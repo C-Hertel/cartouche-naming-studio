@@ -1,0 +1,14 @@
+{
+  "name": "cartouche",
+  "version": "4.0.0",
+  "description": "Ten years of naming organizations and products, in one tool. An app and a skill for Claude.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Christian Hertel (https://christianhertel.com)",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test test/*.test.js",
+    "test:browser": "python3 test/browser/run.py"
+  }
+}
